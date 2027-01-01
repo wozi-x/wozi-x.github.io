@@ -9,7 +9,7 @@ curl -fsSL https://wozi-x.github.io/mac | /bin/bash -p
 
 | Menu | Purpose | Access |
 | --- | --- | --- |
-| **1 · Work** | [Public apps and settings](https://github.com/wozi-x/PKGMacSetupPublic) | No personal GitHub sign-in |
+| **1 · Work** | [Public apps and settings](https://github.com/wozi-x/MacSetupWork) | No personal GitHub sign-in |
 | **2 · Personal** | Private apps and development tools | GitHub sign-in and access to the private setup |
 
 Both paths prepare Command Line Tools and Homebrew. App Store apps require
@@ -37,7 +37,7 @@ curl -fsSL https://wozi-x.github.io/mac |
   PKGMACSETUP_BASE_CONFIG_DIR="$HOME/mac-setup" /bin/bash -p -s -- --work
 ```
 
-The [standalone guide](https://github.com/wozi-x/PKGMacSetupPublic#quick-start)
+The [standalone guide](https://github.com/wozi-x/MacSetupWork#quick-start)
 also covers read-only checks and preference groups.
 
 ## How it starts

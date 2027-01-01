@@ -19,8 +19,9 @@ Project signing stays separate.
 ## Skip the menu
 
 Use `--work` or `--personal` to start one route directly. Use `--status` to
-check the last recorded role and the presence of key tools without installing
-anything. A missing receipt means the role is unknown.
+check the last setup choice and installed tools without changing the Mac.
+Earlier Base receipts display as Work. Earlier Dev and Admin receipts display
+as Personal. A missing receipt displays as unknown.
 
 ```sh
 curl -fsSL https://wozi-x.github.io/mac | /bin/bash -p -s -- --status
@@ -44,5 +45,5 @@ also covers read-only checks and preference groups.
 
 The `/mac` endpoint downloads the complete
 [installer Gist](https://gist.github.com/wozi-x/3a9aea7de1296af6147bacaaae96f6fb),
-checks its shell syntax and then executes it. Existing `--base`, `--dev`
-and `--admin` flags remain available for older scripts.
+checks its shell syntax and then executes it. Older scripts can still use `--base`
+for Work and `--dev` for Personal. Replace any Admin selection with `--personal`.
